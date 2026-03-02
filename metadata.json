@@ -1,0 +1,5 @@
+{
+  "name": "SIIJ - Sistema Integrado de Inteligencia Jurídica",
+  "description": "Plataforma LegalTech para despachos de abogados con lectura inteligente del BOE, anonimización RGPD de documentos, RAG legal y analítica territorial.",
+  "requestFramePermissions": []
+}
